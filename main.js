@@ -220,6 +220,9 @@ addEventListener('keydown', e => {
     }
 });
 addEventListener('keyup', e => { keys[e.code] = false; });
+addEventListener('blur', () => {
+    for (const code in keys) keys[code] = false;
+});
 
 
 let audioCtx = null;
